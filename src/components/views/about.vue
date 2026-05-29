@@ -2,7 +2,7 @@
   <section class="min-h-screen bg-white text-slate-800 px-6 py-16">
     <div class="max-w-5xl mx-auto space-y-10">
       <div class="text-center">
-        <h1 class="text-5xl font-[fantasy] font-bold text-green-700">Welcome to Rwanda</h1>
+        <h1 class="text-5xl font-[san-serif] font-bold text-green-700">Welcome to Rwanda</h1>
         <p class="mt-4 text-lg text-slate-600">We connect visitors with Rwanda’s people, nature, and culture through curated travel experiences.</p>
       </div>
       <div class="grid gap-8 md:grid-cols-2">
