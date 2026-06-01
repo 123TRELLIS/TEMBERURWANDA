@@ -120,8 +120,8 @@
           <img src="../../assets/hills.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/Rwanda _ Musanze.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/Rwanda.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/volcanoes.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/canopy.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
 
         </div>
       </div>

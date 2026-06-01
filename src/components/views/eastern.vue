@@ -85,7 +85,7 @@
 
           <div class="overflow-hidden rounded-2xl shadow-lg">
             <img
-              src=""
+              src="../../assets/UMVA Muhazi.jpg"
               alt="Lake Muhazi"
               class="w-full h-56 object-cover"
             />
@@ -96,7 +96,7 @@
 
           <div class="overflow-hidden rounded-2xl shadow-lg">
             <img
-              src=""
+              src="../../assets/eastern-savannah.jpg"
               alt="Eastern Savannah"
               class="w-full h-56 object-cover"
             />
@@ -116,12 +116,12 @@
 
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/UMVA Muhazi.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/eastern-savannah.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/akagera.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/elephant.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/Rwanda.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/Akagera National Park is Rwanda's last refuge for….jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
 
         </div>
       </div>
