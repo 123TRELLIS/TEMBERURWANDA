@@ -17,7 +17,7 @@
       <!-- HERO IMAGE -->
       <div class="overflow-hidden rounded-3xl shadow-xl">
         <img
-          src="../../assets/.jpg"
+          src="../../assets/museum.jpg"
           alt="Southern Province"
           class="w-full h-[450px] object-cover"
         />
@@ -38,7 +38,7 @@
           </p>
 
           <img
-            src="../../assets/.jpg"
+            src="../../assets/museum.jpg"
             alt="Cultural Site"
             class="mt-6 w-full h-56 object-cover rounded-2xl"
           />
@@ -56,7 +56,7 @@
           </p>
 
           <img
-            src="../../assets/.jpg"
+            src="../../assets/tea-plantation.jpg"
             alt="Tea Plantation"
             class="mt-6 w-full h-56 object-cover rounded-2xl"
           />
@@ -74,7 +74,7 @@
 
           <div class="overflow-hidden rounded-2xl shadow-lg">
             <img
-              src="../../assets/home.jpg"
+              src="../../assets/museum2.jpg"
               alt="Ethnographic Museum"
               class="w-full h-56 object-cover"
             />
@@ -85,7 +85,7 @@
 
           <div class="overflow-hidden rounded-2xl shadow-lg">
             <img
-              src="../../assets/.jpg"
+              src="../../assets/tea-plantation.jpg"
               alt="Tea Estate"
               class="w-full h-56 object-cover"
             />
@@ -96,7 +96,7 @@
 
           <div class="overflow-hidden rounded-2xl shadow-lg">
             <img
-              src="../../assets/.jpg"
+              src="../../assets/museum.jpg"
               alt="King's Palace"
               class="w-full h-56 object-cover"
             />
@@ -116,12 +116,12 @@
 
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
-          <img src="../../assets/531213718570139789.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/bisoke.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/museum.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/tea-plantation.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/canopy.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/477874210483342142.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/hills.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/Rwanda c.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/south.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/huye stadium.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
+          <img src="../../assets/view.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
 
         </div>
       </div>

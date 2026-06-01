@@ -83,11 +83,11 @@
           </div>
 
           <div class="overflow-hidden rounded-2xl shadow">
-            <img
-              src="../../assets/.jpg"
-              alt="Lake Kivu"
-              class="w-full h-56 object-cover"
-            />
+         <img
+  src="../../assets/kivu.jpg"
+  alt="Lake Kivu"
+  class="w-full h-56 object-cover"
+/>
             <div class="p-4">
               <h3 class="font-bold">Lake Kivu</h3>
             </div>
@@ -114,14 +114,12 @@
         </h2>
 
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-
-          <img src="../../assets/canopy.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/lake-kivu.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/nyungwe-forest.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/musanze-caves.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/karisimbi.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/fazenda.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
-
+         <img src="../../assets/canopy.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
+<img src="../../assets/lake kivu.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
+<img src="../../assets/nyungwe.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
+<img src="../../assets/bisoke.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
+<img src="../../assets/volcanoes.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
+<img src="../../assets/fazenda.jpg" class="h-64 w-full object-cover rounded-3xl shadow-lg" />
         </div>
       </div>
 
