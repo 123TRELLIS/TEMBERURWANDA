@@ -62,7 +62,7 @@
         class="group relative h-80 rounded-3xl overflow-hidden shadow-xl"
       >
         <img
-          src="/src/assets/Rwanda 🇷🇼.jpg"
+          src="/src/assets/nyungwe.jpg"
           alt="National Parks"
           class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
         />
