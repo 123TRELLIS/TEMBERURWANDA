@@ -1,5 +1,4 @@
-﻿```vue
-<template>
+﻿<template>
   <section class="min-h-screen bg-gradient-to-b from-white to-green-50 px-6 py-16">
 
     <!-- TITLE -->

@@ -1,6 +1,6 @@
 ﻿```vue
 <script setup>
-import homeImage from '/src/assets/home.jpg'
+import homeImage from '../../assets/home.jpg'
 </script>
 
 <template>
