@@ -106,7 +106,7 @@ import { RouterLink } from 'vue-router'
 
     <!-- COPYRIGHT -->
     <div class="border-t border-green-600 mt-8 pt-4 text-sm text-green-300 text-center">
-      <p>© 2025 Visit Rwanda. All rights reserved</p>
+      <p>© 2025 Visit Rwanda. All rights reserved.Done by SHAMI Tonny</p>
     </div>
     </div>
   </footer>
