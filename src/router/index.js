@@ -10,6 +10,8 @@ import Eastern from "../components/views/eastern.vue";
 import Western from "../components/views/western.vue";
 import Southern from "../components/views/southern.vue";
 import Service from "../components/views/service.vue";
+import Login from "../components/views/login.vue";
+import Register from "../components/views/register.vue";
 
 const routes = [
   {
@@ -67,7 +69,17 @@ const routes = [
     path: "/service",
     name: "Service",
     component: Service,
-  }
+  },
+  {
+    path: "/login",
+    name: "Login",
+    component: Login,
+  },
+  {
+    path:"/register",
+    name:"Register",
+    component: Register,
+  },
 ];
 
 const router = createRouter({

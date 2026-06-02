@@ -34,7 +34,14 @@ import { RouterLink } from 'vue-router'
       </li>
       <li>
         <RouterLink to="/contact" class="hover:text-yellow-300 font-bold">Contact</RouterLink>
-      </li>
+        </li>
+           <RouterLink
+      to="/login"
+      class="bg-yellow-400 text-green-900 px-4 py-2 rounded-xl font-bold hover:bg-yellow-300"
+    >
+      Login
+    </RouterLink>
+     
     </ul>
   </nav>
 </template>    
