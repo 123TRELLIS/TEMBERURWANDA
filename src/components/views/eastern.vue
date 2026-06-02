@@ -120,7 +120,6 @@
           <img src="../../assets/savannah.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/akagera.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/elephant.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/Rwanda.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/Aka.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
 
         </div>
@@ -128,4 +127,4 @@
 
     </div>
   </section>
-</template> 098
+</template> 

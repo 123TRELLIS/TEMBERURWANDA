@@ -119,9 +119,7 @@
           <img src="../../assets/museum.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/tea-plantation.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/canopy.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/south.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
           <img src="../../assets/huye stadium.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
-          <img src="../../assets/view.jpg" class="w-full h-64 object-cover rounded-3xl shadow-lg" />
 
         </div>
       </div>
